@@ -1,0 +1,338 @@
+/* --- 1. GLOBAL STYLES & RESET --- */
+:root {
+    --color-primary: #FFFFFF;
+    --color-text: #333333;
+    --color-accent: #AA9368;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Arial', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-primary);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-text);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--color-accent);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- 2. HEADER & NAVIGATION --- */
+.main-header {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-bar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-utility-left a,
+.nav-utility-right a {
+    margin: 0 15px;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 1px;
+}
+
+.logo {
+    font-size: 1.8em;
+    letter-spacing: 2px;
+}
+
+/* --- 3. HERO SECTION --- */
+.hero-section {
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+    padding-bottom: 5%;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    object-fit: cover;
+}
+
+.hero-content {
+    padding: 60px 20px;
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+.hero-subheading {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+    opacity: 0.7;
+}
+
+.hero-title {
+    font-size: 3.5em;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 2px;
+    border: 1px solid var(--color-accent);
+    transition: all 0.3s;
+}
+
+.cta-button:hover {
+    background-color: var(--color-primary);
+    color: var(--color-accent);
+}
+
+/* --- 4. FEATURED PRODUCTS (6 CARDS) --- */
+.featured-products {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5em;
+    margin-bottom: 60px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-bottom: 50px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.product-card {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border-radius: 2px;
+}
+
+.product-name {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 10px;
+    font-style: italic;
+    min-height: 40px;
+}
+
+.product-price {
+    font-weight: bold;
+    color: var(--color-accent);
+    font-size: 1.1em;
+}
+
+.secondary-cta {
+    background-color: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-text);
+    padding: 10px 30px;
+}
+
+.secondary-cta:hover {
+    background-color: var(--color-text);
+    color: var(--color-primary);
+}
+
+/* --- 5. BRAND STORY SECTION --- */
+.brand-story {
+    padding: 80px 40px;
+    background-color: #fafafa;
+}
+
+.brand-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.brand-text {
+    flex: 1;
+}
+
+.brand-image {
+    flex: 1;
+}
+
+.story-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* --- 6. FOOTER --- */
+.main-footer {
+    background-color: #F7F7F7;
+    padding: 50px 40px 20px;
+    border-top: 1px solid #eee;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 30px;
+}
+
+.footer-section h4 {
+    font-family: var(--font-body);
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 1em;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.subscribe-form input {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    width: 250px;
+    margin-right: 0;
+    font-family: var(--font-body);
+    transition: border-color 0.3s;
+}
+
+.subscribe-form input:focus {
+    outline: none;
+    border-color: var(--color-accent);
+}
+
+.subscribe-form button {
+    padding: 12px 20px;
+    background-color: var(--color-text);
+    color: var(--color-primary);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: var(--color-accent);
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.8em;
+    color: #888;
+}
+
+/* --- 7. RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+    .nav-bar {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav-utility-left, .nav-utility-right {
+        margin: 10px 0;
+    }
+
+    .hero-title {
+        font-size: 2.5em;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+    }
+
+    .brand-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .subscribe-form input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-bar {
+        padding: 0 20px;
+    }
+    
+    .nav-utility-left a,
+    .nav-utility-right a {
+        margin: 0 8px;
+        font-size: 0.8em;
+    }
+    
+    .hero-title {
+        font-size: 2em;
+    }
+    
+    .featured-products {
+        padding: 60px 20px;
+    }
+    
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
